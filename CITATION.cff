@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: "Jahan"
     given-names: "Sigma"
-repository-code: "https://github.com/SigmaJahan/Textual-Dissimilarity-Analysis-for-Duplicate-Bug-Report-Detection"
+repository-code: "https://github.com/SigmaJahan/duplicate-bug-report-dissimilarity"
 license: GPL-3.0
 preferred-citation:
   type: conference-paper
