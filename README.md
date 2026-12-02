@@ -107,11 +107,12 @@ Required parameters for the operations:
 # Cite this work
 ```
 @INPROCEEDINGS{saner2023sigma,
-	author={Jahan, S. and Rahman, M. M.},
-	booktitle={Proc. SANER},
+	author={Jahan, Sigma and Rahman, Mohammad Masudur},
+	booktitle={Proceedings of the IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)},
 	title={Towards Understanding the Impacts of Textual Dissimilarity on Duplicate Bug Report Detection},
 	year={2023},
-	pages={12}
+	pages={25--36},
+	doi={10.1109/SANER56733.2023.00013}
 }
 ```
 

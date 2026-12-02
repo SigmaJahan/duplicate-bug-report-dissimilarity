@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper below."
+title: "Towards Understanding the Impacts of Textual Dissimilarity on Duplicate Bug Report Detection (replication package)"
+type: software
+authors:
+  - family-names: "Jahan"
+    given-names: "Sigma"
+repository-code: "https://github.com/SigmaJahan/duplicate-bug-report-dissimilarity"
+license: GPL-3.0
+preferred-citation:
+  type: conference-paper
+  title: "Towards Understanding the Impacts of Textual Dissimilarity on Duplicate Bug Report Detection"
+  authors:
+    - family-names: "Jahan"
+      given-names: "Sigma"
+    - family-names: "Rahman"
+      given-names: "Mohammad Masudur"
+  collection-title: "2023 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)"
+  start: 25
+  end: 36
+  year: 2023
+  doi: "10.1109/SANER56733.2023.00013"
