@@ -8,6 +8,12 @@ Towards Understanding the Impacts of Textual Dissimilarity on Duplicate Bug Repo
 Sigma Jahan and Mohammad Masudur Rahman
 ```
 
+<p align="center">
+  <img src="figures/study-overview.png" alt="Study overview from bug report collection through similarity-based subsets, replicated techniques and domain-specific embedding">
+  <br>
+  <em>Study overview. We split duplicate reports from Firefox, Eclipse and mobile systems into textually similar and dissimilar subsets, then test existing techniques on each.</em>
+</p>
+
 **1. Dataset preprocessing**
 Run the files from Dataset Pre-processing for Eclipse, Firefox, and Mobile. We have used N-Gram to select the Textually Similar and Dissimilar Duplicate bug reports (Unigram, Bigram and Trigram). There are two sets of datatset from each category: One for the IR-based approach (Dataset for BM25 & LDA+GloVe and another for the DL-based approach (Train_Test dataset). Raw datasets are available as Dataset(primary) in zip format as the size is too huge to upload in GitHub.
 Optional argument:
